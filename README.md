@@ -4,8 +4,6 @@ Drop a photo of trash into a folder and it gets classified and logged to Google 
 
 I built this to practice the whole flow end to end: training an image classifier, wrapping it in something that runs on its own, and putting the results somewhere non-technical people can actually look at.
 
-![dashboard](docs/dashboard.png)
-
 ## How it works
 
 ```
