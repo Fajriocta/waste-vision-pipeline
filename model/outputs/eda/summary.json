@@ -1,0 +1,34 @@
+{
+  "total_images": 2527,
+  "num_classes": 6,
+  "corrupt_images": [],
+  "class_counts": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "imbalance_ratio_max_min": 4.34,
+  "unique_resolutions": [
+    {
+      "width": 512,
+      "height": 384,
+      "n": 2527
+    }
+  ],
+  "color_modes": {
+    "RGB": 2527
+  },
+  "file_size_kb": {
+    "count": 2527.0,
+    "mean": 16.7,
+    "std": 7.4,
+    "min": 5.5,
+    "25%": 11.6,
+    "50%": 15.0,
+    "75%": 19.8,
+    "max": 56.5
+  }
+}

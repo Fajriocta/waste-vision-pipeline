@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.8447,
+  "macro_f1": 0.8274,
+  "weighted_f1": 0.8456,
+  "n_test": 380,
+  "per_class_recall": {
+    "cardboard": 0.833,
+    "glass": 0.803,
+    "metal": 0.887,
+    "paper": 0.91,
+    "plastic": 0.808,
+    "trash": 0.75
+  },
+  "per_class_f1": {
+    "cardboard": 0.893,
+    "glass": 0.836,
+    "metal": 0.84,
+    "paper": 0.89,
+    "plastic": 0.808,
+    "trash": 0.698
+  },
+  "recommended_threshold": 0.85,
+  "target_accuracy_for_threshold": 0.95
+}

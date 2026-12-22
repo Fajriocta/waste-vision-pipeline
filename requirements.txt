@@ -1,0 +1,11 @@
+tensorflow>=2.20
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+ipykernel
+openpyxl
+watchdog
+gspread
+python-dotenv

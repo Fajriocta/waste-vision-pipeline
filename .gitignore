@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# dataset & gambar masuk (download ulang dari Kaggle, lihat README)
+data/
+incoming/
+
+# kredensial Google (service account) — JANGAN di-commit
+credentials/
+.env
+
+# dashboard (Apps Script): dependency & hasil compile
+dashboard/node_modules/
+dashboard/build/
+dashboard/.clasp.json
+
+# file lokal
+results/
+.vscode/
+
+# model hasil training (besar); split/labels/config tetap di-commit
+model/artifacts/*.keras
+model/runs/*/*.keras

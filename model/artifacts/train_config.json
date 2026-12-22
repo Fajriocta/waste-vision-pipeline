@@ -1,0 +1,44 @@
+{
+  "base_model": "MobileNetV2 (imagenet)",
+  "img_size": 224,
+  "batch_size": 32,
+  "seed": 42,
+  "split": {
+    "train": 1768,
+    "test": 380,
+    "val": 379
+  },
+  "head_lr": 0.001,
+  "finetune_lr": 1e-05,
+  "finetune_layers": 40,
+  "epochs_run": {
+    "head": 11,
+    "finetune": 15
+  },
+  "class_weight": {
+    "cardboard": 1.0449,
+    "glass": 0.8419,
+    "metal": 1.0267,
+    "paper": 0.7083,
+    "plastic": 0.8744,
+    "trash": 3.0694
+  },
+  "test_loss": 0.4359,
+  "test_accuracy": 0.8447,
+  "tensorflow_version": "2.22.0",
+  "run_id": "20261217_1328",
+  "trained_at": "2026-12-17 13:28:50",
+  "macro_f1": 0.8274,
+  "per_class_f1": {
+    "cardboard": 0.893,
+    "glass": 0.836,
+    "metal": 0.84,
+    "paper": 0.89,
+    "plastic": 0.808,
+    "trash": 0.698
+  },
+  "threshold": 0.85,
+  "auto_label_coverage": 0.7026,
+  "auto_label_accuracy": 0.9551,
+  "notes": "baseline (dicatat ulang dari hasil 03_evaluate)"
+}
